@@ -43,9 +43,10 @@ export default function Login() {
       {/* Left side - Branding */}
       <div className="hidden lg:flex lg:w-1/2 bg-gradient-to-br from-primary/20 via-background to-info/10 items-center justify-center p-12">
         <div className="max-w-md text-center">
-          <div className="inline-flex items-center justify-center h-20 w-20 rounded-2xl bg-primary mb-8">
+          {/* <div className="inline-flex items-center justify-center h-20 w-20 rounded-2xl bg-primary mb-8">
             <Zap className="h-10 w-10 text-primary-foreground" />
-          </div>
+          </div> */}
+           <img src={Logo} alt=""  className='w-92 h-16 object-contain mx-auto mb-6' />
           <h1 className="text-4xl font-bold mb-4">
             Kaizen <span className="text-gradient">Manufacturing</span>
           </h1>
@@ -79,7 +80,7 @@ export default function Login() {
             <span className="text-xl font-bold">Kaizen</span>
           </div>
 
-            <img src={Logo} alt=""  className='w-72 h-16 mx-auto mb-6' />
+            <img src={Logo} alt=""  className='w-48 h-16  object-contain mx-auto mb-6' />
           <div className="text-center mb-8">
             <h1 className='font-bold text-lg'>Kaizen Smart App</h1>
             <p className="text-muted-foreground mt-2">Sign in to your account</p>
